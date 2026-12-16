@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="396" viewBox="0 0 800 396" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#282621">
+<title>同一只猫的两种场景，三种实验设想</title>
+<rect width="800" height="396" rx="20" fill="#fff6e7"/>
+<path d="M26 132H774M26 264H774" stroke="#dfcdb2" stroke-width="2"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g stroke="#bd501a" stroke-width="6">
+<path d="M45 47h12l6-12 7 28 8-42 8 49 9-36 7 22 6-9h77"/>
+<path d="M45 94h12l6-10 7 22 8-30 8 38 9-34 7 21 8-17 7 12 8-16 8 25 9-29 8 35 8-26 7 9h20"/>
+</g>
+<g stroke="#354f62" stroke-width="4">
+<path d="M37 201h8m8-15v30m9-48v66m10-53v40m10-29v18m14-9h10l17-25h17m-34 25 17 25h17"/>
+<path fill="#ffad65" d="M149 171h44q-5 18-22 18t-22-18Z"/>
+<path d="M155 168q6-14 16-7 9-8 16 7M157 242v-34h28v34m-28 0h28m-8-16h1"/>
+</g>
+<g stroke="#18756b" stroke-width="5">
+<circle cx="78" cy="321" r="31"/><path d="m100 344 23 23M62 318v7m10-15v22m11-29v36m10-25v14"/>
+<path d="M139 301h48m-48 23h38m-38 23h23"/>
+</g></g>
+<g font-size="28" font-weight="bold">
+<text x="226" y="55">量一量，哪一声拖得更长？</text>
+<text x="226" y="187">只听叫声，能猜出它在哪儿吗？</text>
+<text x="226" y="319">听起来像，发生的事也像吗？</text>
+</g>
+<g font-size="22" fill="#524a42">
+<text x="226" y="95">标出每声喵的起点和终点，比较两组时长。</text>
+<text x="226" y="227">让电脑猜饭碗旁还是门口，再揭晓答案。</text>
+<text x="226" y="359">找出最像的五段录音，对照主人当时的记录。</text>
+</g></svg>
