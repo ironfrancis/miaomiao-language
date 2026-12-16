@@ -1,0 +1,17 @@
+{
+  "cat_id": "test-cat",
+  "recording_id": "test-tone",
+  "kind": "synthetic",
+  "context": "测试",
+  "before": "生成",
+  "behavior": "滑音",
+  "after": "结束",
+  "guess": "",
+  "changes": "无",
+  "status": "approved",
+  "license": "test-only",
+  "sample_rate": 8000,
+  "channels": 1,
+  "bits": 16,
+  "frames": 8000
+}

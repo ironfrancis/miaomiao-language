@@ -1,0 +1,12 @@
+build/
+__pycache__/
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.ogg
+*.mp4
+*.zip
+private/
+.env*
+.DS_Store
