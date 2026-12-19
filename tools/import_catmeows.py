@@ -14,6 +14,8 @@ def export(source, target):
     if hashlib.sha256(source.read_bytes()).hexdigest() != ARCHIVE:
         raise ValueError("Unexpected CatMeows archive")
     target.mkdir(parents=True, exist_ok=True)
+    exclusions = Path(__file__).resolve().parents[1] / "research/catmeows/excluded.txt"
+    excluded = set(exclusions.read_text().splitlines())
     rows = []
     hashes = set()
     with zipfile.ZipFile(source) as archive:
@@ -31,6 +33,8 @@ def export(source, target):
                 raise ValueError(name)
             hashes.add(digest)
             dest = target / CONTEXTS[context] / f"{cat}-{take}.wav"
+            if dest.relative_to(target).as_posix() in excluded:
+                continue
             dest.parent.mkdir(exist_ok=True)
             with dest.open("xb") as stream, wave.open(stream, "wb") as audio:
                 audio.setparams((1, 2, 8000, 0, "NONE", ""))
