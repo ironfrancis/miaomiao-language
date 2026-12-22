@@ -16,11 +16,13 @@
 
 ## 我们想知道什么？
 
+[试听与下载 CatMeows 研究集](research/catmeows/) · 20 只猫，206 段实录，限非商业使用（CC BY-NC 4.0）。
+
 同一只猫，**等饭时和在门口等人时，哪一声喵拖得更长？音调会更高吗？**
 
 我们想邀请猫主人和开发者一起做个小实验。你记录猫叫前后的故事，我们把声音画出来，看看同一只猫在不同场景里有没有稳定的规律。
 
-> 目前公开猫叫 **0 条**。请用[邮件模板](submissions/form.txt)私下投稿。请勿把录音贴到 Issue、评论或 PR。
+> 猫主人投稿 **0 条**。请用[邮件模板](submissions/form.txt)私下投稿。请勿把录音贴到 Issue、评论或 PR。
 
 ## 一声喵，记三件事
 
@@ -66,4 +68,4 @@ python3 -m unittest discover -s tests -v
 
 ![合成滑音频谱，频率随时间上升再下降](assets/spectrum.svg)
 
-[数据格式与复用](dataset/) · [审核和撤回](submissions/review.md) · [代码许可 MIT](LICENSE) · [录音与配套标注 CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+[数据格式与复用](dataset/) · [审核和撤回](submissions/review.md) · [代码许可 MIT](LICENSE) · [主人投稿录音与配套标注 CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
